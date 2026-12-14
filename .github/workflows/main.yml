@@ -12,8 +12,6 @@ jobs:
       - name: Build the mod
         uses: geode-sdk/build-geode-mod@main
         with:
-          bindings: geode-sdk/bindings
-          bindings-ref: v5.11.2
           sdk: v5.11.2
           target: Android64
           combine: true
